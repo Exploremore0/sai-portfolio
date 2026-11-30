@@ -1,17 +1,20 @@
-# Portfolio Repository
+# Anjali Dewangan — Portfolio
 
-This repository contains a simple static site for Anjali Dewangan's S&AI project portfolio. 
+A standalone, responsive portfolio built with HTML, CSS, and JavaScript. It includes six S&AI portfolio sections and an original dark, retro-horror-inspired visual style.
 
-## How to view locally
-```bash
-# Clone the repo (if hosted on GitHub) or copy the folder
-cd portfolio/site
-# Open index.html in a browser
-open index.html   # macOS
-```
+## View locally
 
-The site pulls content from the Markdown files under `content/` and applies the interactive 5‑D theme defined in `assets/style/theme.css` and `site/js/app.js`.
+Open `index.html` in a web browser. No build step or dependencies are required.
 
----
-*This README is a placeholder – feel free to expand with deployment instructions (GitHub Pages, Netlify, etc.).*# sai-portfolio1
-# sai-portfolio1
+## GitHub Pages
+
+This repository is public and can be hosted with GitHub Pages. In the repository settings, enable Pages for the `main` branch and its root folder. After the first Pages deployment, the public site will be available at the URL shown in Settings → Pages.
+
+## Sections
+
+- About me
+- Skills
+- S&AI open-source contributions
+- Projects and activities
+- Education and achievements
+- Contact
